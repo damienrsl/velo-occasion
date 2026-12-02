@@ -1,0 +1,115 @@
+{
+  "titre": "Le gratin, côté commuters",
+  "etiquette": "10 vélos de ville · Île-de-France · 3 décembre 2026",
+  "chapo": "281 annonces Leboncoin triées, 16 lues en entier. Classés par note. Touche une photo ou « annonce » pour ouvrir l'annonce.",
+  "regle": "J'ai pris « commuter » au sens : vélo de ville sportif, guidon plat, deux freins, taille M ou 56. Priorité à la courroie : pas de graisse, presque pas d'entretien.",
+  "voisin": ["Voir aussi : les fixies", "../"],
+  "velos": [
+    {
+      "id": "3269511151",
+      "nom": "Schindelhauer Siegfried",
+      "infos": "795 € · Paris 11e · taille 56",
+      "note": "9,0",
+      "drapeaux": ["courroie", "1 vitesse ou fixe", "ta taille"],
+      "pour": "Mon coup de cœur pour toi. Courroie à la place de la chaîne : silencieux, propre, presque sans entretien. Une vitesse ou pignon fixe au choix. C'est la marque du Viktor que tu avais noté 8,7, hors budget à 1 795 €. Housse et antivol en U offerts.",
+      "contre": "Quelques rayures d'usage. Look plus élégant que course : cadre sombre, fourche polie, selle cuir.",
+      "demander": "Les deux freins, l'état de la courroie, la facture."
+    },
+    {
+      "id": "3307377655",
+      "nom": "Canyon Commuter 8",
+      "infos": "990 € · Chatou · taille M",
+      "note": "8,4",
+      "drapeaux": ["courroie", "11 vitesses", "tout équipé"],
+      "pour": "Le plus complet : courroie Gates, 11 vitesses dans le moyeu, freins à disque hydrauliques, éclairage intégré au guidon, garde-boue, porte-bagages. Fourche et tige de selle carbone, 12,2 kg, tout noir.",
+      "contre": "Modèle de 2019, troisième propriétaire. Prix catalogue de 2 200 € d'après le vendeur, qui a la facture d'origine.",
+      "demander": "L'état de la courroie et des plaquettes."
+    },
+    {
+      "id": "3298397281",
+      "nom": "Cannondale Bad Boy 8",
+      "infos": "500 € · Paris 15e · taille M",
+      "note": "8,2",
+      "drapeaux": ["noir mat", "8 vitesses"],
+      "pour": "L'icône du vélo urbain, tout noir, fourche à un seul bras avec suspension. 8 vitesses dans le moyeu, freins à disque hydrauliques, 12 kg. Acheté 1 400 € d'après le vendeur.",
+      "contre": "Le vendeur le conseille jusqu'à 1,77 m : à essayer. Transmission par chaîne, modèle déjà ancien.",
+      "demander": "L'année, et le dernier entretien de la fourche."
+    },
+    {
+      "id": "3290177476",
+      "nom": "Schindelhauer Ludwig VIII",
+      "infos": "1 100 € · Paris 17e · taille 56",
+      "note": "8,1",
+      "drapeaux": ["courroie", "8 vitesses"],
+      "pour": "Le Schindelhauer à vitesses : courroie et 8 vitesses dans le moyeu. Peu utilisé, 2 350 € neuf d'après le vendeur.",
+      "contre": "Proche du plafond de ton budget. Annonce courte, 4 photos.",
+      "demander": "La facture et l'année.",
+      "aussi": [
+        ["le même à 1 000 € à Boissy-Saint-Léger", "https://www.leboncoin.fr/ad/velos/3275272352"],
+        ["le même à 1 200 € Paris 7e", "https://www.leboncoin.fr/ad/velos/3295349999"],
+        ["Ludwig XI taille M à 850 € à Meulan, peinture marquée", "https://www.leboncoin.fr/ad/velos/3245199681"]
+      ]
+    },
+    {
+      "id": "3276375626",
+      "nom": "Canyon noir, vitesses dans le moyeu",
+      "infos": "650 € · Paris 7e · taille M",
+      "note": "7,6",
+      "drapeaux": ["modèle à confirmer"],
+      "pour": "Canyon noir avec porte-bagages avant, freins à disque et vitesses dans le moyeu, en taille M. Le moins cher des Canyon vus.",
+      "contre": "Annonce de deux lignes : ni modèle, ni année, ni état.",
+      "demander": "Le modèle exact, l'année, la facture."
+    },
+    {
+      "id": "3248944090",
+      "nom": "Cube Editor One",
+      "infos": "699 € · Paris 18e · taille M",
+      "note": "7,5",
+      "drapeaux": ["courroie", "vendeur pro"],
+      "pour": "Annoncé à l'état neuf : courroie Gates, fourche carbone, freins à disque hydrauliques, gros pneus de 55 mm, 12 kg. Tu l'avais déjà dans ta liste en neuf.",
+      "contre": "Vendeur professionnel avec une seule photo de catalogue. Aucune vitesse citée : sans doute une seule.",
+      "demander": "Des photos du vrai vélo, la facture et la garantie."
+    },
+    {
+      "id": "3273173016",
+      "nom": "Cannondale Bad Boy 1",
+      "infos": "1 200 € · Paris 6e · taille non indiquée",
+      "note": "7,4",
+      "drapeaux": ["fourche Lefty"],
+      "pour": "La version haut de gamme, achetée vers 2020, avec la fourche Lefty à un bras. Peu utilisée ces dernières années.",
+      "contre": "Prix affiché 1 200 €, mais le texte dit 1 390 €. Taille absente. Au plafond du budget.",
+      "demander": "La taille et le prix réel."
+    },
+    {
+      "id": "3288050391",
+      "nom": "Pelago Airisto",
+      "infos": "700 € · Paris 19e · taille M",
+      "note": "7,2",
+      "drapeaux": ["tout équipé"],
+      "pour": "Acheté neuf en 2022 : selle Brooks, porte-bagages avant Pelago, garde-boue, freins à disque, éclairage par dynamo.",
+      "contre": "Style plus classique que tes photos. Nombre de vitesses non précisé.",
+      "demander": "Le nombre de vitesses, la facture."
+    },
+    {
+      "id": "3213235427",
+      "nom": "Look × Lacoste",
+      "infos": "550 € · Paris 11e · taille M",
+      "note": "7,0",
+      "drapeaux": ["édition limitée", "courroie"],
+      "pour": "Série limitée Look et Lacoste, une vitesse à courroie, crème du cadre aux pneus. Personne n'aura le même.",
+      "contre": "Plus objet de collection que vélo de tous les jours. Annonce de juin.",
+      "demander": "L'état de la courroie, l'année."
+    },
+    {
+      "id": "3305220528",
+      "nom": "Scott Metrix carbone",
+      "infos": "1 200 € · Paris 12e · taille 56",
+      "note": "6,8",
+      "drapeaux": ["environ 9 kg", "carbone"],
+      "pour": "Le plus léger et le plus rapide : cadre carbone de 2023, environ 9 kg, guidon plat, suivi en atelier à Paris 12e.",
+      "contre": "Un gravel transformé, sans courroie ni garde-boue. Au plafond du budget.",
+      "demander": "La facture d'achat."
+    }
+  ],
+  "pied": "Tri fait le 3 décembre 2026 sur Leboncoin en Île-de-France : recherches « commuter », « courroie », Schindelhauer, Cannondale Bad Boy, et vélos de ville de 600 à 1 300 €. Écartés : électriques, pliants, VTT anciens remis au goût du jour, tailles trop petites ou trop grandes. Pas vérifié : la disponibilité, l'état réel, les prix neufs cités par les vendeurs. Les notes sont mon avis. Rien n'est acheté ni réservé. Photos : annonces Leboncoin, elles disparaissent quand l'annonce est retirée."
+}

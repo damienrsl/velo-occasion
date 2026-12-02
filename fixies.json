@@ -1,15 +1,32 @@
 {
   "titre": "Le gratin d'occasion",
-  "etiquette": "10 fixies · Île-de-France · 3 décembre 2026",
+  "etiquette": "11 vélos · Île-de-France · 3 décembre 2026",
   "chapo": "286 annonces Leboncoin triées, 46 lues en entier. Classés par note. Touche une photo ou « annonce » pour ouvrir l'annonce.",
   "regle": "À savoir : presque tous sont des cadres typés piste. Sauf mention « 2 freins », il faut faire monter le deuxième frein avant de rouler dans Paris. Compte 50 à 100 € pièces et pose, c'est mon estimation.",
   "velos": [
+    {
+      "id": "3269511151",
+      "nom": "Schindelhauer Siegfried",
+      "infos": "795 € · Paris 11e · taille 56",
+      "note": "9,0",
+      "drapeaux": [
+        "courroie",
+        "1 vitesse ou fixe",
+        "ta taille"
+      ],
+      "pour": "Trouvé dans les vélos de ville, c'est mon coup de cœur pour toi. Courroie à la place de la chaîne : silencieux, propre, presque sans entretien. Une vitesse ou pignon fixe au choix. C'est la marque du Viktor que tu avais noté 8,7, hors budget à 1 795 €. Housse et antivol en U offerts.",
+      "contre": "Quelques rayures d'usage. Look plus élégant que course : cadre sombre, fourche polie, selle cuir.",
+      "demander": "Les deux freins, l'état de la courroie, la facture."
+    },
     {
       "id": "3312752098",
       "nom": "8bar Krzberg V6",
       "infos": "800 € négociable · Paris 18e · taille 56",
       "note": "8,6",
-      "drapeaux": ["alu argent + carbone", "v8 neuf : 1 215 €"],
+      "drapeaux": [
+        "alu argent + carbone",
+        "v8 neuf : 1 215 €"
+      ],
       "pour": "Cadre alu argent, fourche carbone, composants noirs : le look de tes photos, pensé pour la rue. Porte-bagages avant et sacoche Surly compris. Annonce remontée le 30 novembre.",
       "contre": "Vélo de 2016, traces d'usage. Pédales automatiques à remplacer par des plates.",
       "demander": "Si les deux freins sont bien montés : l'annonce cite un frein 8bar et un frein BLB."
@@ -19,7 +36,10 @@
       "nom": "Aventon Mataro tout noir",
       "infos": "650 € · Créteil · taille 55",
       "note": "8,3",
-      "drapeaux": ["ta taille", "freins à monter"],
+      "drapeaux": [
+        "ta taille",
+        "freins à monter"
+      ],
       "pour": "Noir mat de bout en bout, fourche carbone, roues Mavic Cosmic Carbone SL et Ellipse. Chaîne, boîtier, cintre, potence et pneus neufs.",
       "contre": "Aucun frein cité dans l'annonce. Le texte parle de 1 050 €, le prix affiché est 650 €.",
       "demander": "Le prix réel, et s'il reste les freins d'origine."
@@ -29,7 +49,10 @@
       "nom": "Dolan Pre Cursa",
       "infos": "800 € · Paris 9e · taille 56",
       "note": "8,2",
-      "drapeaux": ["200 km", "1 frein"],
+      "drapeaux": [
+        "200 km",
+        "1 frein"
+      ],
       "pour": "Le Dolan que tu regardais, dans ta taille et sans douane. Monté par un pro : fourche carbone Alpina, roues Mavic Ellipse, potence Thomson, porte-bagages Pelago.",
       "contre": "Géométrie de piste, pneus fins, frein avant seul. En ligne depuis août, donc négociable.",
       "demander": "Le perçage pour un frein arrière."
@@ -39,7 +62,9 @@
       "nom": "Cinelli Tipo Pista gris",
       "infos": "550 € · L'Isle-Adam ou Paris · taille 53",
       "note": "7,8",
-      "drapeaux": ["2 freins"],
+      "drapeaux": [
+        "2 freins"
+      ],
       "pour": "Le seul déjà en règle : deux freins, leviers Campagnolo Record carbone. Gris uni, composants noirs, environ 9 kg, peu roulé.",
       "contre": "Taille 53, un peu juste pour 1,78 m. Annonce de mars.",
       "demander": "Un essai avant tout, pour la taille."
@@ -49,7 +74,10 @@
       "nom": "BLB La Piovra ATK",
       "infos": "650 € ferme · Charenton · taille L",
       "note": "7,6",
-      "drapeaux": ["2 freins", "neuf : 849 à 945 €"],
+      "drapeaux": [
+        "2 freins",
+        "neuf : 849 à 945 €"
+      ],
       "pour": "Deux freins, fourche tout carbone, jantes de 40 mm, pneus neufs, cadre alu aux tubes profilés. Tu l'avais gardé.",
       "contre": "Le vendeur mesure 1,85 m et dit que le cadre lui va parfaitement : risque d'être trop grand.",
       "demander": "La taille du cadre en centimètres."
@@ -59,7 +87,9 @@
       "nom": "State 6061 Black Label v3",
       "infos": "950 € · Courbevoie · taille non indiquée",
       "note": "7,3",
-      "drapeaux": ["2e frein fourni"],
+      "drapeaux": [
+        "2e frein fourni"
+      ],
       "pour": "Acheté neuf 1 152 € en mai 2025, très peu roulé. Frein avant monté, frein arrière et câble fournis. Gris mat, logo rose.",
       "contre": "950 €, c'est trop près du neuf. En ligne depuis juillet : proposer 750 €.",
       "demander": "La taille."
@@ -69,7 +99,9 @@
       "nom": "Leader 735 blanc, roues Roval",
       "infos": "800 € · Paris 10e · taille non indiquée",
       "note": "7,2",
-      "drapeaux": ["le plus spectaculaire"],
+      "drapeaux": [
+        "le plus spectaculaire"
+      ],
       "pour": "Cadre alu blanc, fourche et cintre carbone Cinelli, roues Roval de 60 mm, selle Brooks. Presque jamais roulé.",
       "contre": "Ni taille ni frein dans l'annonce. Le vendeur parle de 2 000 à 3 000 € neuf, chiffre non vérifié.",
       "demander": "Taille, perçage des freins, facture."
@@ -79,7 +111,10 @@
       "nom": "Montage noir, 2 vitesses automatiques",
       "infos": "500 € · Paris 10e · taille L",
       "note": "7,0",
-      "drapeaux": ["pièce unique", "1 frein"],
+      "drapeaux": [
+        "pièce unique",
+        "1 frein"
+      ],
       "pour": "Moyeu SRAM Automatix : la 2e vitesse passe toute seule vers 18 km/h, sans câble ni manette. Cadre alu profilé, fourche carbone, tout noir.",
       "contre": "Peinture maison, un seul frein, c'est le vendeur qui le dit. Taille L à confirmer.",
       "demander": "La taille en centimètres."
@@ -89,7 +124,9 @@
       "nom": "Giant sur mesure, sable",
       "infos": "700 € · Paris 17e · taille 54",
       "note": "6,8",
-      "drapeaux": ["9,3 kg"],
+      "drapeaux": [
+        "9,3 kg"
+      ],
       "pour": "Fourche carbone, roues de 40 mm à roulements scellés, pneus de 32 mm confortables en ville. Le vendeur mesure 1,77 m. Tu l'avais gardé.",
       "contre": "Annonce de juin 2025, peut-être déjà vendu. Cher pour une base Giant repeinte : proposer 500 €.",
       "demander": "S'il est toujours disponible."
@@ -99,11 +136,18 @@
       "nom": "State 7005 alu brut, Aerospoke",
       "infos": "800 € · Paris 14e · taille M",
       "note": "6,5",
-      "drapeaux": ["tes photos", "annonce de 2024"],
+      "drapeaux": [
+        "tes photos",
+        "annonce de 2024"
+      ],
       "pour": "Alu brut, roue avant à cinq bâtons, roue arrière haute, fourche carbone : exactement tes photos. Une deuxième roue arrière offerte.",
       "contre": "Annonce de mai 2024, sans doute vendu. Cadre de piste, frein avant seul.",
       "demander": "S'il est toujours disponible."
     }
   ],
-  "pied": "Tri fait le 3 décembre 2026 sur Leboncoin : pignons fixes d'Île-de-France de 400 à 1 300 €, plus ta recherche « fixie single speed » à Paris. Écartés : tailles trop petites ou trop grandes, vélos de piste sans frein possible, entrée de gamme qu'un neuf à 500 € bat. Pas vérifié : la disponibilité, l'état réel, les tailles annoncées par les vendeurs. Les notes sont mon avis. Rien n'est acheté ni réservé. Photos : annonces Leboncoin, elles disparaissent quand l'annonce est retirée."
+  "pied": "Tri fait le 3 décembre 2026 sur Leboncoin : pignons fixes d'Île-de-France de 400 à 1 300 €, plus ta recherche « fixie single speed » à Paris. Écartés : tailles trop petites ou trop grandes, vélos de piste sans frein possible, entrée de gamme qu'un neuf à 500 € bat. Pas vérifié : la disponibilité, l'état réel, les tailles annoncées par les vendeurs. Les notes sont mon avis. Rien n'est acheté ni réservé. Photos : annonces Leboncoin, elles disparaissent quand l'annonce est retirée.",
+  "voisin": [
+    "Voir aussi : les commuters",
+    "commuters/"
+  ]
 }

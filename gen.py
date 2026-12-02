@@ -35,6 +35,10 @@ main{max-width:980px}
 .avis li.contre{color:var(--texte-2)}
 @media (min-width:700px){.photos{gap:8px}.ligne{margin:36px 0 48px}}
 .pied{margin-top:40px;color:var(--texte-3);font-size:14px;line-height:1.5}
+.aussi{margin:10px 0 0;font-size:15px;line-height:1.5;color:var(--texte-2)}
+.aussi a{color:var(--accent)}
+.voisin{margin:16px 0 0}
+.voisin a{display:inline-block;font:600 13px var(--police-mono);text-transform:uppercase;letter-spacing:.06em;color:var(--accent);text-decoration:none;border:1px solid var(--bord);border-radius:999px;padding:10px 14px}
 """
 
 
@@ -68,13 +72,31 @@ def e(t):
     return html.escape(t, quote=True)
 
 
+def insecables(o):
+    """Espaces insécables : 1 200 €, 1,77 m, « mot », avant les deux-points."""
+    if isinstance(o, dict):
+        return {k: (v if k in ("id", "url", "photos") else insecables(v)) for k, v in o.items()}
+    if isinstance(o, list):
+        return [insecables(v) for v in o]
+    if isinstance(o, str):
+        if o.startswith(("http", "../")) or o.endswith("/"):
+            return o
+        o = re.sub(r"(\d) (\d{3})(?!\d)", "\\1\u202f\\2", o)
+        o = re.sub(r"(\d) (€|kg|km|mm|m\b|vitesses)", "\\1\u00a0\\2", o)
+        o = o.replace("« ", "«\u00a0").replace(" »", "\u00a0»")
+        o = re.sub(r" ([:;?!])", "\u00a0\\1", o)
+        return o
+    return o
+
+
 def main():
-    d = json.load(open(DATA, encoding="utf-8"))
+    d = insecables(json.load(open(DATA, encoding="utf-8")))
     out = ['<!doctype html>\n<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">',
            '<meta name="robots" content="noindex">',
            "<title>%s</title>\n<style>\n/*KIT*/%s</style></head>\n<body>\n<main>" % (e(d["titre"]), CSS),
-           '<header class="hero"><div><p class="etiquette">%s</p><h1>%s</h1><p>%s</p><p class="regle">%s</p></div></header>' % (
-               e(d["etiquette"]), e(d["titre"]), e(d["chapo"]), e(d["regle"]))]
+           '<header class="hero"><div><p class="etiquette">%s</p><h1>%s</h1><p>%s</p><p class="regle">%s</p>%s</div></header>' % (
+               e(d["etiquette"]), e(d["titre"]), e(d["chapo"]), e(d["regle"]),
+               ('<p class="voisin"><a href="%s">%s</a></p>' % (e(d["voisin"][1]), e(d["voisin"][0]))) if d.get("voisin") else "")]
     for n, v in enumerate(d["velos"], 1):
         url = v.get("url") or "https://www.leboncoin.fr/ad/velos/%s" % v["id"]
         ph = v.get("photos") or photos(v["id"])
@@ -84,10 +106,14 @@ def main():
                 e(url), e(u), e(v["nom"])) for u in ph)
         avis = "".join('<li class="%s"><b>%s</b>%s</li>' % (c, e(k), e(t)) for c, k, t in (
             ("pour", "Pour", v.get("pour", "")), ("contre", "Contre", v.get("contre", "")), ("ask", "À demander", v.get("demander", ""))) if t)
+        aussi = ""
+        if v.get("aussi"):
+            aussi = '<p class="aussi">Aussi en vente : ' + " · ".join(
+                '<a href="%s" target="_blank" rel="noopener">%s</a>' % (e(u), e(l)) for l, u in v["aussi"]) + "</p>"
         out.append(
             '<section class="ligne"><div class="tete"><span class="rang">%d</span><div><h2>%s</h2><p class="infos">%s</p><span class="note">%s / 10</span>%s</div>'
-            '<a class="fiche" href="%s" target="_blank" rel="noopener">annonce</a></div><div class="photos n%d">%s</div><ul class="avis">%s</ul></section>' % (
-                n, e(v["nom"]), e(v["infos"]), e(v["note"]), drap, e(url), len(ph), imgs, avis))
+            '<a class="fiche" href="%s" target="_blank" rel="noopener">annonce</a></div><div class="photos n%d">%s</div><ul class="avis">%s</ul>%s</section>' % (
+                n, e(v["nom"]), e(v["infos"]), e(v["note"]), drap, e(url), len(ph), imgs, avis, aussi))
     out.append('<p class="pied">%s</p>\n</main>\n</body></html>' % e(d["pied"]))
     open(OUT, "w", encoding="utf-8").write("\n".join(out))
     print("écrit", OUT, "·", len(d["velos"]), "vélos")
